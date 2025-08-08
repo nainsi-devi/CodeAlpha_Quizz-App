@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/quiz_background"
+    android:layout_height="match_parent"
+    tools:context=".activities.Javascript_Question_Activity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="25dp">
+
+        <TextView
+            android:id="@+id/QusNum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="@string/_0_20"
+            android:textColor="#fff"
+            android:gravity="center"
+            android:textSize="25sp"
+            android:textStyle="bold"/>
+
+
+        <TextView
+            android:id="@+id/txtQuestion"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentStart="true"
+            android:gravity="center"
+            android:layout_below="@id/QusNum"
+            android:layout_marginTop="40dp"
+            android:text="@string/question"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#fff"/>
+
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentStart="true"
+            android:layout_below="@id/txtQuestion"
+            android:layout_marginTop="40dp"
+            android:id="@+id/answerGroup">
+
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/a"
+                android:padding="10dp"
+                android:textSize="20sp"
+                android:id="@+id/btnA"
+                android:checked="false"
+                android:textColor="#fff"/>
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/b"
+                android:padding="10dp"
+                android:textSize="20sp"
+                android:id="@+id/btnB"
+                android:checked="false"
+                android:textColor="#fff"/>
+
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/c"
+                android:textSize="20sp"
+                android:id="@+id/btnC"
+                android:padding="10dp"
+                android:checked="false"
+                android:textColor="#fff"/>
+
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/d"
+                android:padding="10dp"
+                android:textSize="20sp"
+                android:id="@+id/btnD"
+                android:checked="false"
+                android:textColor="#fff"/>
+        </RadioGroup>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnShow_ans"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/show_answer"
+            android:textColor="@color/black"
+            android:layout_below="@id/txtShow_Answer"
+            android:padding="10dp"
+            android:backgroundTint="@color/white"
+            android:textSize="15sp"
+            android:layout_alignParentStart="true"/>
+
+        <TextView
+            android:id="@+id/txtShow_Answer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/show_answer"
+            android:textSize="20dp"
+            android:padding="11dp"
+            android:textStyle="bold"
+            android:layout_margin="15dp"
+            android:visibility="invisible"
+            android:background="@drawable/result_btn"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/background_all"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@+id/answerGroup"/>
+
+        <Button
+            android:id="@+id/btnPrevious"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:textSize="20sp"
+            android:text="@string/previous"
+            android:textStyle="bold"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:textColor="@color/background_all"
+            android:visibility="invisible"
+            android:backgroundTint="@color/white"
+            android:layout_below="@+id/btnSubmit"
+            android:layout_marginTop="10dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"/>
+
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/NEXT"
+            android:id="@+id/btnNext"
+            android:textSize="20sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:textStyle="bold"
+            android:textColor="@color/background_all"
+            android:backgroundTint="@color/white"
+            android:layout_below="@id/btnShow_ans"
+            android:layout_marginTop="27dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"/>
+
+
+
+        <TextView
+            android:id="@+id/ExitQuiz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@+id/btnPrevious"
+            android:gravity="center"
+            android:text="@string/exit_quiz"
+            android:layout_marginTop="15dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:layout_centerHorizontal="true"
+            android:text="@string/submit"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:visibility="invisible"
+            android:layout_below="@id/btnNext"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:textColor="@color/white"
+            android:backgroundTint="#0A920E"/>
+
+
+
+
+    </RelativeLayout>
+
+
+</LinearLayout>

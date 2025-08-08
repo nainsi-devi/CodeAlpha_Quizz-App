@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:padding="40dp"
+    android:overScrollMode="never"
+    android:scrollbars="none"
+    android:clipToPadding="false"
+    android:background="@drawable/quiz_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.LogIn_Activity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="30dp"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical"
+        tools:ignore="ScrollViewSize">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_back"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginTop="30dp"
+            android:textSize="33sp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/login_to_continue"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textColor="@color/input_background"
+            android:layout_marginTop="8dp"
+            android:textSize="22sp"/>
+
+        <EditText
+            android:id="@+id/inputEmail"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:textColorHint="#070707"
+             android:imeOptions="actionNext"
+            android:padding="15dp"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/background_input_"
+            android:hint="@string/email"
+            android:textColor="#040404"
+            android:textSize="20sp"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:id="@+id/inputPassword"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:padding="15dp"
+            android:textColorHint="#070707"
+            android:textColor="#040404"
+            android:imeOptions="actionDone"
+            android:inputType="textPassword"
+            android:background="@drawable/background_input_"
+            android:hint="@string/password"
+            android:textSize="20sp"
+            android:layout_marginTop="30dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="@string/log_in_loginActivity"
+            android:id="@+id/btnLogin"
+            android:textSize="20sp"
+            android:padding="18dp"
+            android:background = "@drawable/login_btn"
+            android:textColor="@color/white"/>
+        <TextView
+            android:id="@+id/txtSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_up_loginActivity"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textSize="19sp"
+            android:layout_marginTop="15dp"/>
+
+        <ProgressBar
+            android:id="@+id/progressbar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            style="?actionBarTabBarStyle"
+            android:layout_margin="30dp"
+            android:visibility="invisible"/>
+
+
+
+    </LinearLayout>
+
+</ScrollView>
